@@ -21,13 +21,13 @@ Ready to see if IPRoyal is right for you? Let's dive in.
 | **Geo-Targeting** | Country-level (State/City targeting for Residential & Mobile) |
 | **Rotation Options** | *Sticky sessions*, *Rotating proxies* |
 | **Concurrent Connections** | Unlimited (depends on plan type) |
-| **IP Pool Size** | '2M+ Residential IPs (Dynamic)', 'Thousands of Static & Mobile IPs' |
+| **IP Pool Size** | **2M+ Residential IPs (Dynamic)**, **Thousands of Static & Mobile IPs** |
 | **Session Control** | Supported (sticky sessions up to 24 hours on some plans) |
-| **Use Case Suitability** | 'Web scraping', 'Ad verification', 'Market research', 'Streaming', 'Social media automation' |
+| **Use Case Suitability** | **Web scraping**, **Ad verification**, **Market research**, **Streaming**, **Social media automation** |
 | **Dashboard & API Access** | Yes (User-friendly dashboard + API integration support) |
-| **Pricing Structure** | 'Pay-as-you-go (Residential & Mobile)', 'Monthly/GB-based for others' |
+| **Pricing Structure** | _Pay-as-you-go (Residential & Mobile)_, _Monthly/GB-based for others_ |
 | **Free Trial** | No free trial, but affordable entry-level pricing |
-| **Customer Support** | 'Live chat', 'Email support' |
+| **Customer Support** | **Live chat**, **Email support** |
 | **Uptime & Performance** | 99.9% uptime, high-speed residential proxies |
 | **Refund Policy** | 24-hour refund for unused traffic (for eligible plans) |
 
