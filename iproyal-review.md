@@ -19,7 +19,7 @@ Ready to see if IPRoyal is right for you? Let's dive in.
 | **Protocols Supported** | HTTP, HTTPS, SOCKS5 |
 | **Authentication Methods** | IP Whitelisting, Username:Password |
 | **Geo-Targeting** | Country-level (State/City targeting for Residential & Mobile) |
-| **Rotation Options** | 'Sticky sessions', 'Rotating proxies' |
+| **Rotation Options** | *Sticky sessions*, *Rotating proxies* |
 | **Concurrent Connections** | Unlimited (depends on plan type) |
 | **IP Pool Size** | '2M+ Residential IPs (Dynamic)', 'Thousands of Static & Mobile IPs' |
 | **Session Control** | Supported (sticky sessions up to 24 hours on some plans) |
