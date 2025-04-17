@@ -1,7 +1,7 @@
 # IPRoyal Review
 Proxy services protect your online privacy and security by hiding your identity. Among many providers, IPRoyal has become a trusted name in proxy services.
 
-In this review, we'll look at what makes IPRoyal special, including its features and pricing. The company offers privacy tools that work well for everyone - whether you want to browse privately or need to collect market research data for your business.
+In this review, we'll look at what makes [**IPRoyal**](https://iproyal.com/) special, including its features and pricing. The company offers privacy tools that work well for everyone - whether you want to browse privately or need to collect market research data for your business.
 
 Ready to see if IPRoyal is right for you? Let's dive in.
 
